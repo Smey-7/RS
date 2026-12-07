@@ -1,6 +1,6 @@
 FROM python:3.12-slim
 
-COPY fastapi/ fastaaip/
+COPY fastapi/ fastapi/
 
 WORKDIR /
 

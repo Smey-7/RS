@@ -16,3 +16,9 @@ services:
     container_name: RS_client
     ports:
       - "271:80"
+  fastapi:
+    build: 
+      context: .
+      dockerfile: fastapi/Dockerfile
+    ports: 
+      - "1493:8000"
